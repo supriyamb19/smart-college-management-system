@@ -1,4 +1,7 @@
 node_modules/
-backend/college.db
-.env
 dist/
+.env
+*.db
+*.db-shm
+*.db-wal
+server/college-data.json
